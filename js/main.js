@@ -161,6 +161,25 @@
     }
 
     /* ----------------------------------------------------------
+       Page body images — click to lightbox (engineering pages)
+    ---------------------------------------------------------- */
+    var pageBody = document.querySelector('.page-body');
+    if (pageBody && lightbox) {
+        var bodyImgs = Array.from(pageBody.querySelectorAll('img'));
+        bodyImgs.forEach(function (img, i) {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', function () {
+                lbSlides = bodyImgs;
+                lbIdx    = i;
+                updateLightbox();
+                lightbox.classList.add('is-open');
+                lightbox.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+    }
+
+    /* ----------------------------------------------------------
        Fade-in on scroll (lightweight intersection observer)
     ---------------------------------------------------------- */
     const fadeEls = document.querySelectorAll('.proj-card, .discipline__head, .gallery-item');
