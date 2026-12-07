@@ -1,0 +1,7 @@
+interested in recyling vapes, as they are all around me in trash cans at college
+interested in led array, how it works, and keeping batteries out of landfills.
+Gutted the internals and communicated with LED array over SPI and a microcontroller put in line
+Scanned hex codes to figure what command links to what LED in array
+Programmed blackjack logic to run on microcontroller with one input button on back and completed game with winning, losing, and tying animations
+
+year: 26S

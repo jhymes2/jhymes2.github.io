@@ -6,6 +6,8 @@
     <meta name="description" content="Receipt Printer — Jonah Hymes Technical Portfolio">
     <title>Receipt Printer — Jonah Hymes</title>
 
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231a3a5c'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='700' fill='%23f8f6f1'>JH</text></svg>">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -15,8 +17,12 @@
         .fade-init { opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease; }
         .fade-init.in-view { opacity: 1; transform: translateY(0); }
     </style>
+
+    <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
 </head>
 <body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
 
     <div class="reg-mark reg-mark--tl" aria-hidden="true"></div>
     <div class="reg-mark reg-mark--tr" aria-hidden="true"></div>
@@ -115,11 +121,13 @@
             </div>
         </header>
 
-        <div class="page-body">
+        <div class="page-body" id="main-content">
 
-            <div class="img-placeholder img-placeholder--hero" aria-label="Project hero image placeholder">
-                <span class="img-placeholder__icon">[ Image ]</span>
-            </div>
+            <img
+                src="../images/Reciept/Reciept.jpg"
+                alt="Printed album receipt coming out of the thermal printer"
+                style="width:100%; height:480px; object-fit:cover; display:block; margin-bottom:var(--space-xl);"
+            >
 
             <div class="page-columns">
                 <div class="text-block">
@@ -185,24 +193,48 @@
                 </aside>
             </div>
 
+            <!-- ── INTERACTIVE DEMO ─────────────────────── -->
+            <div class="receipt-demo">
+                <div class="chapter-label">
+                    <div class="chapter-label__line"></div>
+                    <span class="chapter-label__text mono">Interactive demo</span>
+                    <div class="chapter-label__line"></div>
+                </div>
+
+                <div class="py-terminal">
+                    <div class="py-terminal__header">
+                        <span class="py-terminal__label mono">main.py — browser demo</span>
+                        <span class="py-terminal__status is-loading" id="pyStatus">Loading Python runtime…</span>
+                    </div>
+                    <div class="py-terminal__output" id="pyOutput" aria-live="polite" aria-label="Terminal output"></div>
+                    <div class="py-terminal__input-row">
+                        <span class="py-terminal__caret" aria-hidden="true">❯</span>
+                        <input
+                            type="text"
+                            id="pyInput"
+                            class="py-terminal__input"
+                            placeholder="waiting for runtime…"
+                            disabled
+                            autocomplete="off"
+                            spellcheck="false"
+                            aria-label="Terminal input"
+                        >
+                    </div>
+                </div>
+            </div>
+
             <div class="gallery-grid">
                 <div class="gallery-item">
-                    <div class="img-placeholder" style="aspect-ratio:4/3;">
-                        <span class="img-placeholder__icon">[ Image ]</span>
-                    </div>
-                    <p class="gallery-item__caption">Caption goes here</p>
+                    <img src="../images/Reciept/Dither Terminal.jpg" alt="Dithered image output displayed in terminal" style="aspect-ratio:4/3;object-fit:cover;">
+                    <p class="gallery-item__caption">Dithered image output in terminal</p>
                 </div>
                 <div class="gallery-item">
-                    <div class="img-placeholder" style="aspect-ratio:4/3;">
-                        <span class="img-placeholder__icon">[ Image ]</span>
-                    </div>
-                    <p class="gallery-item__caption">Caption goes here</p>
+                    <img src="../images/Reciept/Images.jpg" alt="Dithered image printed on receipt paper" style="aspect-ratio:4/3;object-fit:cover;">
+                    <p class="gallery-item__caption">Dithered image on receipt paper</p>
                 </div>
                 <div class="gallery-item">
-                    <div class="img-placeholder" style="aspect-ratio:4/3;">
-                        <span class="img-placeholder__icon">[ Image ]</span>
-                    </div>
-                    <p class="gallery-item__caption">Caption goes here</p>
+                    <img src="../images/Reciept/Reciept.jpg" alt="Album review receipt printed by thermal printer" style="aspect-ratio:4/3;object-fit:cover;">
+                    <p class="gallery-item__caption">Album review receipt</p>
                 </div>
             </div>
 
@@ -244,5 +276,6 @@
     </div>
 
     <script src="../js/main.js"></script>
+    <script type="py" src="../images/reciept/python/browser_main.py"></script>
 </body>
 </html>

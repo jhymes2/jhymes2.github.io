@@ -196,6 +196,17 @@
 
         fadeEls.forEach(function (el) {
             el.classList.add('fade-init');
+
+            // Stagger siblings within the same grid container
+            if (el.classList.contains('proj-card') || el.classList.contains('gallery-item')) {
+                var siblings = Array.from(el.parentElement.children);
+                var sibIdx = siblings.indexOf(el);
+                el.style.transitionDelay = (sibIdx * 75) + 'ms';
+                el.addEventListener('transitionend', function () {
+                    el.style.transitionDelay = '';
+                }, { once: true });
+            }
+
             observer.observe(el);
         });
     }

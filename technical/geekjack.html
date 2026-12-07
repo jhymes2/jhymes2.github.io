@@ -6,6 +6,8 @@
     <meta name="description" content="GeekJack — Jonah Hymes Technical Portfolio">
     <title>GeekJack — Jonah Hymes</title>
 
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231a3a5c'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='700' fill='%23f8f6f1'>JH</text></svg>">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -17,6 +19,8 @@
     </style>
 </head>
 <body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
 
     <div class="reg-mark reg-mark--tl" aria-hidden="true"></div>
     <div class="reg-mark reg-mark--tr" aria-hidden="true"></div>
@@ -97,39 +101,94 @@
                 <div class="page-hero__meta">
                     <div class="meta-item">
                         <span class="meta-item__label">Type</span>
-                        <span class="meta-item__value">—</span>
+                        <span class="meta-item__value">Embedded Systems, Hardware Hacking</span>
                     </div>
                     <div class="meta-item">
                         <span class="meta-item__label">Status</span>
-                        <span class="meta-item__value">In Progress</span>
+                        <span class="meta-item__value">Complete</span>
                     </div>
                     <div class="meta-item">
                         <span class="meta-item__label">Year</span>
                         <span class="meta-item__value">2026</span>
                     </div>
+                    <div class="meta-item">
+                        <span class="meta-item__label">Protocol</span>
+                        <span class="meta-item__value">SPI</span>
+                    </div>
                 </div>
             </div>
         </header>
 
-        <div class="page-body">
+        <div class="page-body" id="main-content">
 
-            <div class="img-placeholder img-placeholder--hero" aria-label="Project hero image placeholder">
-                <span class="img-placeholder__icon">[ Image ]</span>
-            </div>
+            <img
+                src="../images/GeekJack/IMG_3046.jpg"
+                alt="GeekJack project"
+                style="width:100%; height:480px; object-fit:cover; display:block; margin-bottom:var(--space-xl);"
+            >
 
             <div class="page-columns">
                 <div class="text-block">
                     <h2>Overview</h2>
-                    <p>Project description coming soon.</p>
+                    <p>
+                        Disposable vapes pile up in every trash can on campus — each one containing a working LED array, a battery, and a microcontroller that gets thrown away after a single use. GeekJack started as a question: what's actually inside these things, and can the hardware be made to do something useful?
+                    </p>
+                    <p>
+                        The vape was gutted and the LED array kept. By communicating with the array over SPI and scanning through hex codes, the commands were mapped to individual LEDs — enough to understand the display well enough to drive it arbitrarily. The original electronics were replaced with a microcontroller programmed to run Blackjack, with a single button wired to the back of the housing as the only input.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">How it works</h2>
+                    <p>
+                        The player hits the button to be dealt a hand. Each subsequent press either hits or stands, depending on the game state. The microcontroller tracks the dealer's hand, applies standard Blackjack rules, and resolves the round. Winning, losing, and tying each trigger a distinct LED animation.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">Motivation</h2>
+                    <p>
+                        Vapes are a significant source of battery waste — lithium cells and circuit boards in single-use plastic, designed to be thrown away. Keeping the hardware alive a little longer, even for something as silly as Blackjack, felt like the right instinct. The LED array and battery end up in a landfill either way; this at least gives them one more use.
+                    </p>
                 </div>
 
                 <aside class="sidebar-details" aria-label="Project details">
                     <p class="sidebar-details__label">Spec Sheet</p>
                     <div class="detail-row">
                         <span class="detail-row__key">Year</span>
-                        <span class="detail-row__val">2026</span>
+                        <span class="detail-row__val">2026 (Spring)</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Type</span>
+                        <span class="detail-row__val">Hardware Hack</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Protocol</span>
+                        <span class="detail-row__val">SPI</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Input</span>
+                        <span class="detail-row__val">Single button</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Display</span>
+                        <span class="detail-row__val">Recycled vape LED array</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Animations</span>
+                        <span class="detail-row__val">Win, lose, tie</span>
                     </div>
                 </aside>
+            </div>
+
+            <div class="gallery-grid" style="margin-bottom:var(--space-xl);">
+                <div class="gallery-item">
+                    <video
+                        src="../images/GeekJack/IMG_3574.MOV"
+                        controls
+                        muted
+                        playsinline
+                        style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"
+                        aria-label="GeekJack demo video"
+                    ></video>
+                    <p class="gallery-item__caption">Demo</p>
+                </div>
             </div>
 
         </div>

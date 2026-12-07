@@ -79,7 +79,7 @@ body::before {
     content: '';
     position: fixed;
     inset: 0;
-    z-index: 9999;
+    z-index: 50;
     pointer-events: none;
     opacity: 0.025;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noise)'/%3E%3C/svg%3E");
@@ -906,7 +906,7 @@ body::before {
     display: block;
     position: relative;
     transition: background 0.22s ease, color 0.22s ease;
-    min-height: 90px;
+    min-height: 150px;
 }
 
 .proj-card:hover {
@@ -1979,4 +1979,206 @@ body::before {
     .gallery-grid {
         grid-template-columns: 1fr;
     }
+}
+
+/* ================================================================
+   TYPOGRAPHY — WIDOW & ORPHAN CONTROL
+   ================================================================ */
+
+h1, h2, h3 {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+/* ================================================================
+   SKIP LINK
+   ================================================================ */
+
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--blue-deep);
+    color: var(--white);
+    padding: 8px 20px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    z-index: 10000;
+    transition: top 0.2s;
+    white-space: nowrap;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ================================================================
+   FOCUS VISIBLE
+   ================================================================ */
+
+:focus-visible {
+    outline: 2px solid var(--blue-mid);
+    outline-offset: 3px;
+    border-radius: 1px;
+}
+
+:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* ================================================================
+   ACTIVE / PRESS STATES
+   ================================================================ */
+
+.nav__toggle:active,
+.nav-overlay__close:active,
+.page-nav__home:active,
+.landing-resume:active,
+.carousel__btn:active {
+    transform: scale(0.96);
+    transition-duration: 80ms;
+}
+
+.hero__about-cta:active {
+    transform: scale(0.97);
+    transition-duration: 80ms;
+}
+
+.proj-card:active {
+    transform: scale(0.99);
+}
+
+.landing-tile:active {
+    transform: scale(0.995);
+}
+
+/* ================================================================
+   RECEIPT DEMO TERMINAL
+   ================================================================ */
+
+.receipt-demo {
+    margin-bottom: var(--space-xl);
+}
+
+.receipt-demo > .chapter-label {
+    margin-bottom: var(--space-md);
+}
+
+.py-terminal {
+    border: 1px solid rgba(26, 58, 92, 0.18);
+    background: var(--paper);
+    font-family: var(--font-mono);
+    overflow: hidden;
+}
+
+.py-terminal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px var(--space-sm);
+    border-bottom: 1px solid rgba(26, 58, 92, 0.12);
+    background: var(--paper-dark);
+    gap: var(--space-sm);
+}
+
+.py-terminal__label {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+}
+
+.py-terminal__status {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    color: var(--blue-mid);
+    flex-shrink: 0;
+}
+
+@keyframes py-pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.35; }
+}
+
+.py-terminal__status.is-loading {
+    animation: py-pulse 1.4s ease infinite;
+}
+
+.py-terminal__output {
+    min-height: 320px;
+    max-height: 540px;
+    overflow-y: auto;
+    padding: var(--space-sm);
+    scroll-behavior: smooth;
+}
+
+.py-terminal__output div {
+    font-size: 0.76rem;
+    line-height: 1.6;
+    white-space: pre;
+    color: var(--ink);
+}
+
+.py-terminal__output .line--receipt {
+    color: var(--blue-deep);
+    font-weight: 400;
+}
+
+.py-terminal__output .line--echo {
+    color: var(--blue-mid);
+}
+
+.py-terminal__output .line--prompt {
+    color: var(--ink-light);
+    margin-top: 2px;
+}
+
+.py-terminal__output .line--dim {
+    color: var(--ink-light);
+    opacity: 0.7;
+}
+
+.py-terminal__input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px var(--space-sm);
+    border-top: 1px solid rgba(26, 58, 92, 0.12);
+    background: var(--paper-dark);
+}
+
+.py-terminal__caret {
+    font-size: 0.78rem;
+    color: var(--blue-mid);
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.py-terminal__input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--ink);
+    line-height: 1.6;
+    min-width: 0;
+}
+
+.py-terminal__input::placeholder {
+    color: var(--ink-light);
+    opacity: 0.45;
+}
+
+.py-terminal__input:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
 }
