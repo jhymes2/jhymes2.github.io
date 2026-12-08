@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bigger, Boulder, Better — Jonah Hymes Technical Portfolio">
+    <title>Bigger, Boulder, Better — Jonah Hymes</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231a3a5c'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='700' fill='%23f8f6f1'>JH</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .fade-init { opacity: 0; transform: translateY(12px); transition: opacity 0.5s ease, transform 0.5s ease; }
+        .fade-init.in-view { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <div class="reg-mark reg-mark--tl" aria-hidden="true"></div>
+    <div class="reg-mark reg-mark--tr" aria-hidden="true"></div>
+    <div class="reg-mark reg-mark--bl" aria-hidden="true"></div>
+    <div class="reg-mark reg-mark--br" aria-hidden="true"></div>
+
+    <nav class="nav" id="siteNav" aria-label="Site navigation">
+        <div class="nav__inner">
+            <a href="../index.html" class="nav__logo" aria-label="Jonah Hymes — Home">
+                <span class="nav__logo-name">Jonah Hymes</span>
+                <span class="nav__logo-sub">Engineering &amp; Fine Art</span>
+            </a>
+            <a href="../about.html" class="nav__about mono">About</a>
+            <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navOverlay">
+                <span>Index</span>
+                <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true" role="dialog" aria-label="Site index">
+        <div class="nav-overlay__inner">
+            <div class="nav-overlay__top">
+                <span class="nav-overlay__wordmark">Jonah Hymes</span>
+                <button class="nav-overlay__close" id="navClose">Close &nbsp;×</button>
+            </div>
+            <div class="nav-overlay__body">
+                <div>
+                    <p class="nav-overlay__section-label">Technical</p>
+                    <ul class="nav-overlay__list">
+                        <li><a href="../technical/phillips.html"><span class="nav-item__num">01</span>Phillips</a></li>
+                        <li><a href="../technical/mouse.html"><span class="nav-item__num">02</span>Micromouse</a></li>
+                        <li><a href="../technical/miteout.html"><span class="nav-item__num">03</span>Miteout</a></li>
+                        <li><a href="../technical/receipt-printer.html"><span class="nav-item__num">04</span>Receipt Printer</a></li>
+                        <li><a href="../technical/dfr.html"><span class="nav-item__num">05</span>DFR</a></li>
+                        <li><a href="../technical/robotics.html"><span class="nav-item__num">06</span>DSRT</a></li>
+                        <li><a href="../technical/2791.html"><span class="nav-item__num">07</span>2791</a></li>
+                        <li><a href="../technical/bridges.html"><span class="nav-item__num">08</span>Bridges</a></li>
+                        <li><a href="../technical/geekjack.html"><span class="nav-item__num">09</span>GeekJack</a></li>
+                        <li><a href="../technical/bouldering-sanitation.html"><span class="nav-item__num">10</span>Bouldering Sanitation</a></li>
+                        <li><a href="../technical/bigger-boulder-better.html"><span class="nav-item__num">11</span>Bigger, Boulder, Better</a></li>
+                        <li><a href="../technical/dtui-final.html"><span class="nav-item__num">12</span>Fantasy Field</a></li>
+                    </ul>
+                </div>
+                <div class="nav-overlay__rule" aria-hidden="true"></div>
+                <div>
+                    <p class="nav-overlay__section-label">Art</p>
+                    <ul class="nav-overlay__list">
+                        <li><a href="../art/glass.html"><span class="nav-item__num">01</span>Stained Glass</a></li>
+                        <li><a href="../art/printmaking.html"><span class="nav-item__num">02</span>Printmaking</a></li>
+                        <li><a href="../art/photo.html"><span class="nav-item__num">03</span>Photo</a></li>
+                        <li><a href="../art/writings.html"><span class="nav-item__num">04</span>Writings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="nav-overlay__footer">
+                <a href="../about.html">About</a>
+                <a href="mailto:jonah.d.hymes.28@dartmouth.edu">Contact</a>
+                <span class="nav-overlay__edition">Ed.&nbsp;MMXXVI</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-wrap">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span class="breadcrumb__sep" aria-hidden="true">/</span>
+            <a href="../engineering.html">Engineering</a>
+            <span class="breadcrumb__sep" aria-hidden="true">/</span>
+            <span class="breadcrumb__current">Bigger, Boulder, Better</span>
+        </nav>
+
+        <header class="page-hero">
+            <div class="page-hero__bg" aria-hidden="true"></div>
+            <div class="page-hero__content">
+                <p class="page-hero__section mono">Technical — 11</p>
+                <h1 class="page-hero__title">Bigger, Boulder, Better</h1>
+                <p class="page-hero__role">ENGS 21 — Team 11</p>
+                <div class="page-hero__meta">
+                    <div class="meta-item">
+                        <span class="meta-item__label">Type</span>
+                        <span class="meta-item__value">Class Project</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-item__label">Status</span>
+                        <span class="meta-item__value">Award Winner</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-item__label">Year</span>
+                        <span class="meta-item__value">26S</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-body" id="main-content">
+
+            <img
+                src="../images/BiggerBoulderBetter/final-device.jpg"
+                alt="On Belay, the final climbing wall cleaning device"
+                style="width:100%; height:480px; object-fit:contain; background:#fff; display:block; margin-bottom:var(--space-xl);"
+            >
+
+            <div class="page-columns">
+                <div class="text-block">
+                    <h2>Overview</h2>
+                    <p>
+                        Climbing gym walls are hard to clean, so they rarely get cleaned. The standard method is to strip every hold, pull the wall panels, power-wash them off-site, and reinstall everything. That takes all day, closes the gym, and usually happens about once a year. Researchers have described the walls as a &ldquo;fecal veneer,&rdquo; and two climbers on our team had picked up infections from them.
+                    </p>
+                    <p>
+                        For ENGS 21, our team built <em>On Belay</em>, a device that cleans a climbing wall without taking it apart. A gym employee threads the gym&rsquo;s existing ropes through the device and belays it up the wall. On the way down, a spinning brush clears chalk and a sprayer mists disinfectant.
+                    </p>
+                    <p>
+                        The project won the <strong>Phillip R. Jackson Award</strong> for Spring 2026. Each term, Thayer&rsquo;s Review Board gives it to the best overall group in ENGS 21. The criteria are the problem&rsquo;s importance to society, user-centered design, how sophisticated and difficult the design is, how well the prototype works and was tested, and the quality of the written and oral milestones.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">Choosing a design</h2>
+                    <p>
+                        We considered four concepts: a rail-mounted curtain of disinfectant-soaked microfiber (Clean-O-Drapes), a suction-adhered wall-crawling robot (Wallba), a telescoping scrubber pole (Clean-Stik), and a belayed brush unit (On Belay). We scored them against weighted specs for ease of use, sanitation, wall safety, speed, durability, and cost. On Belay came out on top. It uses rope and anchors gyms already have, one person can run it, and it scrubs at whatever pace the operator lowers it.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">Prototyping</h2>
+                    <p>
+                        The first prototype paired a drill-battery motor with an oscillating brush. It didn&rsquo;t clean well, so the second switched to a long roller brush on a fiberglass axle, driven by a chain. The third set the final body: a laser-cut chassis, brush arms, and wheels. The fourth added the belay system, and testing pushed it from one rope to two because a single rope couldn&rsquo;t hold the device against the wall. The brush arms went through wood, machined aluminum, and a long run of trial-and-error shapes before they held the brush at the right angle.
+                    </p>
+                    <p>
+                        The final prototype combines four subsystems: the roller, the belay, the electronics, and the disinfectant sprayer. User feedback shaped it directly. We added 3D-printed covers over the chain, brush, and electronics. We adjusted the brush angle to keep the chain from jumping. A relay now holds off the brush and sprayer until the device reaches the top of the wall, so it doesn&rsquo;t spray chalk and fluid on the way up.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">Results</h2>
+                    <p>
+                        We tested at the Dartmouth climbing gym, swabbing the wall before and after cleaning and culturing the samples against positive and negative controls. On Belay cut bacteria by <strong>89.6%</strong>, beating our 80% target. It cleaned a 30&nbsp;sq&nbsp;ft strip in <strong>5&nbsp;min 45&nbsp;s</strong>, setup included, against a 15-minute target and an all-day status quo. One person could run it, it left no damage on the wall, and it never slipped during testing. The parts came to <strong>$260.80</strong>, under the $300 budget.
+                    </p>
+                    <p>
+                        It fell short in two places. It survived a 5&nbsp;ft drop onto mats but not the 15&nbsp;ft target, and it only works on walls angled 5&deg; or less, short of the 40&deg; overhangs we aimed for.
+                    </p>
+
+                    <h2 style="margin-top:2rem;">Takeaways</h2>
+                    <p>
+                        Next steps would be handling overhung walls, replacing wood and printed parts with metal and tougher plastics, automatic on/off and raising/lowering, and a wider brush. My own takeaway was to design for modularity. Being able to swap one part quickly is what kept the iteration moving. Getting separate modules to work together turned out to be harder than getting any one of them to work.
+                    </p>
+                </div>
+
+                <aside class="sidebar-details" aria-label="Project details">
+                    <p class="sidebar-details__label">Spec Sheet</p>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Year</span>
+                        <span class="detail-row__val">2026 (Spring)</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Course</span>
+                        <span class="detail-row__val">ENGS 21</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Award</span>
+                        <span class="detail-row__val">Phillip R. Jackson Award</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Team</span>
+                        <span class="detail-row__val">Greta Batchelor, Finnley Blankenship, Jonah Hymes, Gaven May</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Bacteria reduction</span>
+                        <span class="detail-row__val">89.6%</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Clean time</span>
+                        <span class="detail-row__val">5:45 / 30 sq ft</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Parts cost</span>
+                        <span class="detail-row__val">$260.80</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Power</span>
+                        <span class="detail-row__val">12V drill battery</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Max wall angle</span>
+                        <span class="detail-row__val">5&deg;</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-row__key">Report</span>
+                        <span class="detail-row__val"><a href="../texts/Written%20Final%20Report%20-%20Team%2011.pdf">PDF ↗</a></span>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="gallery-grid" style="margin-bottom:var(--space-xl);">
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/concept-sketch.jpg" alt="First sketch of On Belay" loading="lazy">
+                    <p class="gallery-item__caption">Concept sketch</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/prototype-1.jpg" alt="First prototype with oscillating brush" loading="lazy">
+                    <p class="gallery-item__caption">Prototype 1 — oscillating brush</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/prototype-2.jpg" alt="Second prototype with roller brush" loading="lazy">
+                    <p class="gallery-item__caption">Prototype 2 — chain-driven roller</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/prototype-3.jpg" alt="Third prototype with laser-cut chassis" loading="lazy">
+                    <p class="gallery-item__caption">Prototype 3 — looks-like</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/prototype-4.jpg" alt="Fourth prototype belayed on a climbing wall" loading="lazy">
+                    <p class="gallery-item__caption">Prototype 4 — works-like, on the wall</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/final-prototype.jpg" alt="Final prototype from several angles" loading="lazy">
+                    <p class="gallery-item__caption">Final prototype</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/drawings.jpg" alt="Annotated drawings of the subsystems" loading="lazy">
+                    <p class="gallery-item__caption">Subsystem layout</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/testing.jpg" alt="Team members and a gym volunteer testing the device" loading="lazy">
+                    <p class="gallery-item__caption">Testing at the gym</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/in-use.jpg" alt="Device being belayed down a climbing wall" loading="lazy">
+                    <p class="gallery-item__caption">Belaying the device</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/plate-before.jpg" alt="Agar plate from swab before cleaning" loading="lazy">
+                    <p class="gallery-item__caption">Swab culture — before</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/BiggerBoulderBetter/plate-after.jpg" alt="Agar plate from swab after cleaning" loading="lazy">
+                    <p class="gallery-item__caption">Swab culture — after</p>
+                </div>
+            </div>
+
+        </div>
+
+        <nav class="page-nav" aria-label="Project navigation">
+            <a href="bouldering-sanitation.html" class="page-nav__link page-nav__link--prev">Bouldering Sanitation</a>
+            <a href="../engineering.html" class="page-nav__home mono">↑ All Work</a>
+            <a href="dtui-final.html" class="page-nav__link page-nav__link--next">Fantasy Field</a>
+        </nav>
+
+        <footer class="footer">
+            <div class="footer__perf" aria-hidden="true"></div>
+            <div class="footer__inner">
+                <div class="footer__left">
+                    <p class="footer__name">Jonah Hymes</p>
+                    <p class="footer__sub">Engineering &amp; Fine Art</p>
+                </div>
+                <div class="footer__ornament" aria-hidden="true">◆</div>
+                <div class="footer__right">
+                    <p class="footer__contact"><a href="mailto:jonah.d.hymes.28@dartmouth.edu">Get in touch →</a></p>
+                    <p class="footer__edition mono">Ed.&nbsp;MMXXVI</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+
+    </div>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+        <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+        <button class="lightbox__btn lightbox__btn--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+        <div class="lightbox__content">
+            <img class="lightbox__img" id="lbImg" src="" alt="">
+            <p class="lightbox__caption" id="lbCaption"></p>
+        </div>
+        <button class="lightbox__btn lightbox__btn--next" id="lbNext" aria-label="Next">&#8250;</button>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
